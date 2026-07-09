@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Media Project Auto Organizer</title>
+  <meta name="description" content="Organize Adobe Premiere Pro & After Effects projects automatically with one click." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="blob blob-one"></div>
+  <div class="blob blob-two"></div>
+
+  <header class="nav">
+    <div class="brand">
+      <div class="logo">M</div>
+      <span>Media Project Auto Organizer</span>
+    </div>
+    <a class="nav-cta" href="https://wa.me/201091339187" target="_blank">Buy Now</a>
+  </header>
+
+  <main>
+    <section class="hero section reveal">
+      <div class="app-icons">
+        <div class="adobe-icon pr">Pr</div>
+        <div class="adobe-icon ae">Ae</div>
+      </div>
+      <p class="eyebrow">Premiere Pro + After Effects Tool</p>
+      <h1>Stop Wasting Time Organizing Projects.</h1>
+      <p class="hero-text">Automatically organize your Adobe Premiere Pro & After Effects projects in one click. Keep footage, audio, client files, coloring, and finals perfectly arranged.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="https://wa.me/201091339187" target="_blank">Get Lifetime Access</a>
+        <div class="price-badge"><b>Only $2</b><span>or 100 EGP</span></div>
+      </div>
+    </section>
+
+
+
+    <section class="code-section section reveal" id="folder-code">
+      <div class="section-title">
+        <p class="eyebrow">Free PowerShell Code</p>
+        <h2>Create the perfect project folders instantly.</h2>
+        <p class="section-subtitle">Copy this command, open PowerShell inside your project folder, paste it, and your folders will be created automatically.</p>
+      </div>
+      <div class="code-card">
+        <div class="code-header">
+          <span>PowerShell</span>
+          <button class="copy-code" id="copyCodeBtn" type="button" aria-label="Copy PowerShell code">
+            <span class="copy-text">Copy</span>
+            <span class="copy-check">✓</span>
+          </button>
+        </div>
+        <pre><code id="powershellCode">@(
+    &quot;01 - Material Client&quot;,
+    &quot;02 - Footage &amp; Icons&quot;,
+    &quot;03 - Audio &amp; SFX&quot;,
+    &quot;04 - Coloring &amp; Grading&quot;,
+    &quot;05 - Final&quot;
+) | ForEach-Object { New-Item -ItemType Directory -Name $_ -Force }</code></pre>
+      </div>
+    </section>
+
+    <section class="demo section reveal" aria-label="Motion demo">
+      <div class="section-title">
+        <p class="eyebrow">Live Motion Demo</p>
+        <h2>One click. Everything organized.</h2>
+      </div>
+      <div class="demo-stage">
+        <button class="organize-btn" id="organizeBtn">Organize</button>
+        <div class="cursor" id="cursor"></div>
+        <div class="folder f1">Material Client</div>
+        <div class="folder f2">Footage & Icons</div>
+        <div class="folder f3">Audio & SFX</div>
+        <div class="folder f4">Coloring & Grading</div>
+        <div class="folder f5">Final</div>
+      </div>
+    </section>
+
+    <section class="features section reveal">
+      <div class="section-title">
+        <p class="eyebrow">Features</p>
+        <h2>Built for real video editors.</h2>
+      </div>
+      <div class="grid">
+        <article class="card"><span>01</span><h3>One Click Organization</h3><p>Automatically organize your Premiere Pro & After Effects projects.</p></article>
+        <article class="card"><span>02</span><h3>Instant Search</h3><p>Find any footage, image, audio, composition, or sequence instantly.</p></article>
+        <article class="card"><span>03</span><h3>Global Shortcuts</h3><p>Access the organizer faster with keyboard shortcuts.</p></article>
+        <article class="card"><span>04</span><h3>Professional Workflow</h3><p>Keep every project clean and easy to edit later.</p></article>
+        <article class="card"><span>05</span><h3>Team Friendly</h3><p>Anyone can open your project without searching forever.</p></article>
+        <article class="card"><span>06</span><h3>Save Hours Weekly</h3><p>Stop wasting time looking for missing assets.</p></article>
+      </div>
+    </section>
+
+    <section class="apps section reveal">
+      <div class="section-title">
+        <p class="eyebrow">Supported Apps</p>
+        <h2>Works perfectly with</h2>
+      </div>
+      <div class="apps-row">
+        <div class="app-card"><div class="adobe-icon pr big">Pr</div><h3>Adobe Premiere Pro</h3></div>
+        <div class="app-card"><div class="adobe-icon ae big">Ae</div><h3>Adobe After Effects</h3></div>
+      </div>
+    </section>
+
+    <section class="pricing section reveal" id="buy">
+      <div class="price-card">
+        <p class="eyebrow">Lifetime License</p>
+        <h2>$2</h2>
+        <p class="or">or 100 EGP</p>
+        <div class="payments">
+          <div>Vodafone Cash</div>
+          <div>InstaPay</div>
+        </div>
+        <a class="btn primary full" href="https://wa.me/201091339187" target="_blank">Send Screenshot on WhatsApp</a>
+        <p class="small">Send payment screenshot to: <b>01091339187</b></p>
+      </div>
+    </section>
+
+    <section class="steps section reveal">
+      <div class="section-title">
+        <p class="eyebrow">How to Buy</p>
+        <h2>Get it in 3 simple steps.</h2>
+      </div>
+      <div class="steps-row">
+        <div class="step"><b>1</b><p>Send 100 EGP via Vodafone Cash or InstaPay.</p></div>
+        <div class="step"><b>2</b><p>Take a screenshot of the payment.</p></div>
+        <div class="step"><b>3</b><p>Send the screenshot on WhatsApp to 01091339187.</p></div>
+      </div>
+    </section>
+
+    <section class="faq section reveal">
+      <div class="section-title"><p class="eyebrow">FAQ</p><h2>Quick answers.</h2></div>
+      <details><summary>Does it work on Premiere?</summary><p>Yes, it works inside Adobe Premiere Pro.</p></details>
+      <details><summary>Does it work on After Effects?</summary><p>Yes, it also works inside Adobe After Effects.</p></details>
+      <details><summary>Is it a one-time payment?</summary><p>Yes. Pay once and get lifetime access.</p></details>
+      <details><summary>Does it work offline?</summary><p>Yes, the tool works offline after installation.</p></details>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Media Project Auto Organizer. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
